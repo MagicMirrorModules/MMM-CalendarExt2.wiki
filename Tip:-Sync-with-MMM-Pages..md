@@ -29,14 +29,13 @@ Let's configure.
   }
 },
 ```
-I've set 3 pages (page:0, page:1, page:2). Each has some other modules like `clock`. Now I'll show a different view of MMM-CalendarExt2. 
+I've set 3 pages (page:0, page:1, page:2). Each has some other modules like `clock`. Now I'll show a different view of MMM-CalendarExt2 in each page. 
 
 **`MMM-CalendarExt2`**
 ```js
 {
   module: 'MMM-CalendarExt2',
   position: "top_left", // meaningless.
-  classes: "Calendar",
   config: {
     rotateInterval: 0,
     updateInterval: 1000 * 60 * 60,
