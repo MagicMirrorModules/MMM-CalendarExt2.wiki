@@ -102,7 +102,8 @@ Then, see `notifications` section. When `PAGE_INCREMENT` is coming, **`sceneNext
 The results are above pictures.
 
 **One More Thing**
-_Hey, I want to empty page 3. How to remove view or scene in that page?_
+
+_Hey, I want page 3 empty. How to remove view or scene in that page?_
 
 I wrote `className:fakeScene,` in 3rd scene config. Let's add this into your `css/custom.css`
 ```css
@@ -111,6 +112,7 @@ I wrote `className:fakeScene,` in 3rd scene config. Let's add this into your `cs
 }
 ```
 
-Now, 3rd page will be displayed like this.
+Now, the 3rd scene will be displayed like this.
+
 ![](https://raw.githubusercontent.com/eouia/MMM-CalendarExt2/master/doc/Page_4.png)
 
